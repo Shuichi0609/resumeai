@@ -1,0 +1,21 @@
+# Render Blueprint: ONE free web service that serves the React app AND the /api routes.
+# Render → New → Blueprint → pick this repo. You'll be asked for GEMINI_API_KEY (never commit it).
+services:
+  - type: web
+    name: resumeai
+    runtime: node
+    plan: free
+    buildCommand: npm ci --include=dev && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: NODE_ENV
+        value: production
+      - key: GEMINI_API_KEY
+        sync: false # entered in the Render dashboard, kept secret
+      # Optional: uncomment to try the bigger (slower, often busy) model
+      # - key: GEMINI_MODEL
+      #   value: gemini-3.8-flash

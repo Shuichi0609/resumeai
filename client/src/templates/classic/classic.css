@@ -1,0 +1,31 @@
+/* Classic ATS template – HTML preview. Uses pt units and Helvetica/Arial so it
+   closely matches the react-pdf output (ClassicPdf.jsx). */
+.tpl-classic {
+  font-family: Helvetica, Arial, sans-serif;
+  font-size: 10pt;
+  line-height: 1.35;
+  color: #1a1a1a;
+}
+.tpl-classic a { color: inherit; text-decoration: none; }
+.tpl-classic a:hover { text-decoration: underline; color: #1d3c8f; }
+.cl-header { text-align: center; margin-bottom: 6pt; }
+.cl-name { font-size: 20pt; font-weight: 700; color: #0f1b3d; letter-spacing: .3pt; margin: 0; line-height: 1.15; }
+.cl-headline { font-size: 10.5pt; color: #444; margin-top: 3pt; }
+.cl-contact { font-size: 9pt; color: #333; margin-top: 5pt; display: flex; flex-wrap: wrap; justify-content: center; gap: 0 5pt; }
+.cl-sep { color: #999; }
+.cl-section { margin-top: 10pt; }
+.cl-heading {
+  font-size: 10.5pt; font-weight: 700; color: #0f1b3d; text-transform: uppercase; letter-spacing: .8pt;
+  border-bottom: .75pt solid #0f1b3d; padding-bottom: 2pt; margin: 0 0 5pt;
+}
+.cl-entry { margin-bottom: 6pt; }
+.cl-row { display: flex; justify-content: space-between; gap: 10pt; }
+.cl-entry-title { font-weight: 700; }
+.cl-date, .cl-meta { color: #333; white-space: nowrap; font-size: 9.5pt; }
+.cl-sub { font-style: italic; color: #333; }
+.cl-text { margin: 0 0 2pt; }
+.cl-bullets { margin: 2pt 0 0; padding-left: 12pt; }
+.cl-bullets li { margin-bottom: 1.5pt; }
+.cl-flash { animation: cl-flash 2.4s ease-out; border-radius: 4px; }
+@keyframes cl-flash { 0%, 30% { background: #efe7ff; box-shadow: 0 0 0 4px #efe7ff; } 100% { background: transparent; box-shadow: 0 0 0 4px transparent; } }
+.cl-entry-title a { font-weight: 400; }
